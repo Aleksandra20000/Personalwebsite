@@ -16,9 +16,10 @@ GardenHub.tasks = GardenHub.storage.get('gardenTasks', [
 ]);
 
 GardenHub.events = GardenHub.storage.get('gardenEvents', [
-  { id: 1, name: 'Sałata', date: new Date(GardenHub.today.getFullYear(), GardenHub.today.getMonth(), GardenHub.today.getDate() + 2).toISOString().slice(0, 10), color: 'green' },
-  { id: 2, name: 'Rzodkiewka', date: new Date(GardenHub.today.getFullYear(), GardenHub.today.getMonth(), GardenHub.today.getDate() + 5).toISOString().slice(0, 10), color: 'pink' },
-  { id: 3, name: 'Marchew', date: new Date(GardenHub.today.getFullYear(), GardenHub.today.getMonth(), GardenHub.today.getDate() + 9).toISOString().slice(0, 10), color: 'amber' }
+  { id: 1, name: 'Alokasja', date: new Date(GardenHub.today.getFullYear(), GardenHub.today.getMonth(), GardenHub.today.getDate() + 2).toISOString().slice(0, 10), color: 'green' },
+  { id: 2, name: 'Monstera', date: new Date(GardenHub.today.getFullYear(), GardenHub.today.getMonth(), GardenHub.today.getDate() + 5).toISOString().slice(0, 10), color: 'pink' },
+  { id: 3, name: 'Aloes', date: new Date(GardenHub.today.getFullYear(), GardenHub.today.getMonth(), GardenHub.today.getDate() + 9).toISOString().slice(0, 10), color: 'amber' }
+  { id: 4, name: 'Hortensja', date: new Date(GardenHub.today.getFullYear(), GardenHub.today.getMonth(), GardenHub.today.getDate() + 9).toISOString().slice(0, 10), color: 'blue' }
 ]);
 
 GardenHub.photos = GardenHub.storage.get('gardenPhotos', []);
